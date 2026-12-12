@@ -1,472 +1,277 @@
-# EX.NO.10 – CONTENT CREATION USING PROMPT PATTERNS
+# Ex No:10
+Content Creation (Reports, Articles, Case Studies, etc.) Using Prompt Patterns
+## Name: GANESH C
+## Register Number: 212225230071
+
+## Aim:
+To demonstrate how various prompting techniques (query decomposition, decision-making, semantic filtering, etc.) can be employed to create content such as reports, articles, case studies, or creative works like comic books, using ChatGPT or similar models. The objective is to highlight how different prompt structures affect the content's quality, coherence, and structure.
+
+## Procedure:
+1.	Introduction to Prompt Patterns: Begin by understanding the following prompt patterns:
+○	Query Decomposition: Breaking down complex queries into smaller, actionable parts.
+○	Decision Making: Asking the model to choose between options or directions.
+○	Answer Engineering: Refining outputs by giving detailed instructions on how to structure or format the answer.
+○	Fact Check List: Ensuring the content is factually accurate, especially for reports or case studies.
+○	Tail Generation: Extending the content logically to create depth in storytelling or analysis.
+○	Menu Actions: Presenting multiple action choices and guiding the AI to select one.
+○	Semantic Filter: Applying filters to control the tone, style, and accuracy of the content.
+2.	Choosing the Content Type: Decide on the type of content you want to create. This could be:
+○	Reports (e.g., industry analysis, sustainability reports, etc.)
+○	Case Studies (e.g., business solutions, technological innovations)
+○	Articles (e.g., opinion pieces, educational articles)
+○	Creative Content (e.g., comic book story, short stories, video scripts)
+3.	For example, you could choose a business report on market trends, a case study on a successful startup, or even a story-based prompt like creating a fictional world for a comic.
+4.	Creating the Prompts:
+○	Start with simple prompts to generate initial content.
+○	Gradually refine the prompts, moving toward more complex techniques like decision-making (asking the model to pick one of several options), tail generation (extending the narrative), and semantic filtering (adjusting style or tone).
+5.	Generating and Refining Outputs: Use the model to generate initial drafts, and then refine the outputs using iterative adjustments:
+○	For a report, prompt the model with basic data, then ask for a deeper analysis and insights.
+○	For creative content, refine the initial story idea with specific details on characters, settings, or actions.
+6.	Review and Evaluation: After generating content, evaluate the outputs for:
+○	Coherence: Is the generated content logical and structured?
+○	Creativity/Originality: Is the content engaging and fresh?
+○	Accuracy: Is the content factually accurate (for reports and case studies)?
+○	Tone and Style: Does the content match the intended tone (formal, creative, educational)?
+________________________________________
+Test Case Scenarios for Content Generation: (USE ANY 2)
+content generation scenarios:
+1.	Business Report on Market Trends
+2.	Case Study on Business Success
+3.	Article on Climate Change
+4.	Creative Writing - Sci-Fi Short Story
+5.	Educational Report on Renewable Energy
+6.	Product Launch Announcement
+7.	Travel Blog Post
+8.	Research Paper on Artificial Intelligence
+9.	Interview Transcript for Documentary
+10.	Sustainability Practices in Fashion
+11.	How to Build an E-commerce Website
+12.	Social Issue Awareness Campaign
+13.	Artificial Intelligence Impact on Healthcare
+## Instructions:
+1.	Select a Topic: Choose a topic (e.g., market trends, climate change, sci-fi story) that interests you.
+2.	Use Basic Prompts: Start by crafting simple, general prompts to generate initial content.
+3.	Refine Your Prompts: Gradually introduce more complexity by adding details, refining the structure, and using different prompt techniques like decision making or semantic filtering.
+4.	Evaluate the Output: Review the generated content for clarity, creativity, and accuracy.
+5.	Iterate for Improvement: Based on the feedback, refine the prompts and regenerate the content as needed.
 
-**Date:** 26/11/2026
-**Reg. No.:** 212225230071
+## Deliverables:
+1.	First Draft: A basic draft of the report, case study, article, or story generated using simple prompts.
+2.	Refined Content: A more detailed and structured output, achieved by applying more advanced prompt techniques.
+3.	Multiple Versions: Different versions of the content, showing the effect of prompt changes on the output.
+4.	Final Version: The polished version of the content after incorporating feedback and refining the prompts.
 
-## AIM
+## OUTPUT:
 
-To demonstrate how various prompting techniques such as query decomposition, decision making, answer engineering, fact-check lists, tail generation, menu actions, and semantic filtering can be used to generate and refine content such as reports, articles, and case studies using ChatGPT or similar AI models.
+# Test Case 1: Creative Writing - Sci-Fi Short Story: "The Last Archivist"
 
----
+The objective is to create a story about the last person in an abandoned city, starting simply and then refining the narrative through structured prompting.
 
-## OBJECTIVE
+**1. First Draft: Simple Prompt (Establishing Baseline)**
 
-The objectives of this experiment are:
+Technique: Basic Query
 
-1. To understand different prompt patterns used in AI-based content generation.
-2. To generate an initial draft using simple prompts.
-3. To improve the generated content using advanced prompting techniques.
-4. To compare different versions of AI-generated content.
-5. To evaluate the generated content based on coherence, creativity, accuracy, tone, and structure.
+Prompt: Write a short sci-fi story about a person who lives alone in an abandoned city.
 
----
+Goal: Generate initial, unrefined content to establish a baseline.
 
-# PROCEDURE
+Output: First Draft (The content is generic, focusing only on isolation and survival.)
 
-### Step 1: Introduction to Prompt Patterns
+The Quiet of Sector 7
 
-The following prompt patterns were studied:
+Kael lived in the shell of Neo-Babylon. Dust coated everything. His days were spent trekking through collapsed market districts, scavenging for functional water filters and canned rations. The silence was the worst part; a dense, heavy quiet that swallowed all sounds. One night, while repairing a broken solar panel, he saw a flicker on his ancient terminal—a single, repeating light that wasn't supposed to be there. It pulsed, green against the rust-red screen. Kael had a choice: ignore it, or risk everything for the possibility of contact. He hesitated, his finger hovering over the input key, wondering if loneliness was more dangerous than whatever that light represented.
 
-* **Query Decomposition:** Dividing a complex task into smaller and manageable sub-tasks.
-* **Decision Making:** Asking the AI model to select the most appropriate option from multiple choices.
-* **Answer Engineering:** Providing detailed instructions about the expected structure, format, depth, and style of the answer.
-* **Fact Check List:** Instructing the model to identify claims that require verification and avoid unsupported information.
-* **Tail Generation:** Asking the model to continue and expand an existing piece of content logically.
-* **Menu Actions:** Providing several possible actions and allowing the model to select or recommend the most suitable one.
-* **Semantic Filter:** Controlling the generated content according to specific requirements such as tone, audience, relevance, complexity, and subject.
+**2. Refined Content: Query Decomposition & Menu Actions**
 
-### Step 2: Selection of Content Scenarios
+Technique: Query Decomposition
 
-Two scenarios were selected for this experiment:
+Prompt: Break the story into character, setting, and conflict parts.
 
-1. **Business Report on Market Trends**
-2. **Artificial Intelligence Impact on Healthcare**
+Goal: Improve narrative focus and clarity.
 
-### Step 3: Basic Prompt Creation
+Technique: Menu Action
 
-A simple prompt was initially given to generate basic content for each selected scenario.
+Prompt: Present choices to force a specific plot direction.
 
-### Step 4: Prompt Refinement
+Goal: Introduce agency and advance the plot immediately.
 
-The basic prompts were progressively enhanced using query decomposition, decision making, answer engineering, fact checking, and semantic filtering.
+Prompt (Decomposed + Menu Action):
 
-### Step 5: Output Generation
+Query: "The protagonist is Elara, the last archivist in the dead city of Neo-Veridia. Her routine is retrieving power cells from the subterranean vaults. Suddenly, she detects a faint, repeating signal, not from the city's old systems. Should she: (A) Ignore the signal, (B) Immediately travel to the signal's source, or (C) Repair the old transmitter and send a coded reply? Choose (C) and continue the story, detailing the process and the message she sends."
 
-The AI model was used to generate:
+Output: Refined Content (More descriptive, Elara is more active, and the plot is concrete.)
 
-* First draft
-* Refined version
-* Multiple versions
-* Final polished version
+Elara’s fingers tightened on the rusted console. The archivist didn't just survive; she maintained hope. Choosing (C), she dragged the massive, shielded transmitter array out of Storage Vault B. It took her three days to replace the quantum capacitor and splice the main fiber line. When ready, she composed a message—not a plea, but a challenge: Veridia-01, dormant. Status: Archivist Online. Identify yourself, or remain silent. The coded pulse, a single, desperate breath, left the ruined city and vanished into the void. Elara stood in the echoing room, now the sender of the last message from a dead world.
 
-### Step 6: Evaluation
+**3. Multiple Versions: Semantic Filter & Tail Generation**
 
-The generated outputs were evaluated based on:
+Version A: Semantic Filter (Controlling Tone)
 
-* Coherence
-* Creativity
-* Accuracy
-* Relevance
-* Tone and style
-* Organization
-* Completeness
+Technique: Semantic Filter
 
----
+Prompt: Apply stylistic constraints (paranoid, suspenseful tone).
 
-# TEST CASE 1: BUSINESS REPORT ON MARKET TRENDS
+Goal: Change the emotional register of the scene.
 
-## 1. Topic
+Prompt (Semantic Filter):
 
-**Emerging Market Trends in the Technology Industry**
+"Rewrite the scene of Elara sending the coded reply. The tone must be intensely paranoid and suspenseful. Emphasize the silent, oppressive atmosphere of the city and her fear of being discovered by an unknown entity."
 
----
+Output: Version A (Suspenseful Tone)
 
-## 2. Basic Prompt
+The air in the vault was not silence; it was a held breath. Every wrench turn, every spark from the capacitor, felt like a thunderclap announcing her location to the emptiness. Elara worked in shadows, sweat clinging to the static-charged air. She didn't trust the signal. It felt too clean, too deliberate. As she hit the transmission key, a cold certainty settled over her: she hadn't sent a reply; she had pulled a trigger. She instantly shut down all primary systems, plunging the city into absolute blackness, convinced whatever was out there would now track the energy spike back to its source. The quiet returned, but now it was the silence of a hunter waiting for its prey.
 
-**Prompt:**
+Version B: Tail Generation (Adding Plot Depth)
 
-> "Write a report about current technology market trends."
+Technique: Tail Generation
 
-### First Draft Output
+Prompt: Extend the narrative with a specific plot requirement.
 
-The technology industry is continuously changing due to advancements in artificial intelligence, cloud computing, cybersecurity, automation, and digital transformation. Businesses are increasingly adopting digital technologies to improve productivity and customer experience.
+Goal: Create depth and a galaxy-spanning conflict.
 
-Artificial intelligence has become an important technology for organizations across different industries. Cloud computing enables businesses to access computing resources without maintaining large physical infrastructure. Cybersecurity is also becoming increasingly important because organizations handle large amounts of digital information.
+Prompt (Tail Generation):
 
-Other important trends include automation, Internet of Things, data analytics, and software-as-a-service platforms. These technologies are expected to influence businesses and consumers in the coming years.
+"Using the latest version of the story (Elara sends the coded reply), write a final chapter that logically extends the narrative. Elara receives a response within minutes. Describe the entity on the other end, its name (The Stellar Cartographer), and what they want from her archival knowledge. This entity must state that her knowledge is the key to either saving or ending the current civilized galaxy, thus leading to a massive, immediate conflict."
 
----
+Output: Version B (Extended Conflict)
 
-## 3. Refined Prompt Using Query Decomposition
+Minutes later, the console shrieked—a response. The message was complex, impossibly fast, and signed: The Stellar Cartographer. Its text, rendered in a cold, precise script, was terrifying: Veridia's data is required for calibration. Your archives hold the true star-chart of the ‘Great Collapse.’ We need the records of the event you call the 'Dark Silence.' The Cartographer revealed that the very star-lanes the current galactic federation used were based on corrupted data, and that Elara’s archive was the only clean source left. Using it would either allow them to navigate away from the approaching Temporal Plague (saving the galaxy) or inadvertently open the gateways to the entity that started the Great Collapse (ending it). Elara realized her silent routine had now made her the single most important, and most hunted, person in the known universe.
 
-**Prompt:**
+**4. Final Version: Answer Engineering & Conclusion**
 
-> "Create a business report on emerging technology market trends. Break the task into the following sections: introduction, major technology trends, business impact, opportunities, challenges, future outlook, and conclusion. Discuss artificial intelligence, cloud computing, cybersecurity, automation, and IoT. Write the report in a formal style suitable for engineering students."
+Technique: Answer Engineering
 
-### Improved Output
+Prompt: Mandate a specific structure and ending twist.
 
-The technology market is experiencing rapid transformation as organizations adopt digital technologies to improve operational efficiency and create new business opportunities.
+Goal: Deliver a polished, coherent final product with a specific narrative payoff.
 
-### Major Technology Trends
+Prompt (Answer Engineering):
 
-**Artificial Intelligence:**
-AI is being adopted for automation, prediction, customer service, content generation, and decision support.
+"Combine the best suspenseful elements from Version A and the conflict from Version B. The complete story must be structured in three parts: Part I: The Routine, Part II: The Signal, and Part III: The Answer. Ensure the conclusion uses a sudden twist where the supposed 'Stellar Cartographer' is actually the cause of the city's abandonment (The Great Collapse), leaving a lingering, unanswered question for the reader."
 
-**Cloud Computing:**
-Cloud platforms provide scalable computing, storage, databases, and software services without requiring organizations to maintain all infrastructure themselves.
+Output: Final Version (Polished and structured, incorporating all prior refinements.)
 
-**Cybersecurity:**
-As businesses become increasingly digital, protecting applications, networks, and data has become a major priority.
+## The Last Archivist: Final Version
 
-**Automation:**
-Automation helps organizations reduce repetitive manual tasks and improve operational efficiency.
+**Part I: The Routine**
 
-**Internet of Things:**
-IoT connects physical devices and sensors to networks, enabling organizations to collect and analyze real-time information.
+Elara, the city's self-appointed archivist, moved through Neo-Veridia like a ghost in a tomb. Dust, fine as ground shadow, was her constant companion. Her life was defined by the retrieval of the next power cell from the subterranean vaults, a task of ritualistic survival. Every step on the cracked synth-pavement was monitored, not by others, but by herself, ensuring the rhythmic pulse of the ventilation system—the only sign of life—did not falter. The silence was not peaceful; it was a blanket woven of oppressive, waiting emptiness. She had not seen a living soul in 1,000 sun-cycles. Her only mission: to guard the forbidden historical logs detailing the Great Collapse.
 
-### Business Impact
+**Part II: The Signal**
 
-These technologies can reduce operational costs, improve productivity, support data-driven decisions, and enable new digital services.
+It happened during a routine diagnostic of the defunct satellite array. A faint, repeating burst of energy pulsed green against the rust-red screen. It was not city static; it was external, clean, and terrifyingly deliberate. Paranoia, her oldest friend, immediately whispered that she had been found. She chose to risk everything, dragging the ancient, high-gain transmitter out of its shielding. Working in the dark, she replaced the quantum capacitor, the metallic clicks echoing like gunshots in the vast, dead city. She composed her message: Veridia-01, dormant. Archivist Online. Identify yourself, or remain silent. The coded pulse, a single act of defiance, vanished into the void, leaving her heart hammering against the renewed, agonizing silence.
 
-### Opportunities
+**Part III: The Answer**
 
-Organizations can use emerging technologies to develop innovative products, enter new markets, improve customer experiences, and optimize business processes.
+The console shrieked. A response, impossibly fast, signed The Stellar Cartographer. The message demanded the forbidden records, the true star-charts of the Great Collapse, claiming they were needed to save the galaxy from the approaching Temporal Plague. Elara felt a surge of hope—she wasn't the last, and her life’s work mattered.
 
-### Challenges
+She began transmitting the first encryption key, her hands shaking. As the data stream started, a second, hidden field in the Cartographer's response scrolled across her screen, a self-diagnostic snippet from the incoming ship's primary core. It was not a log of a rescue vessel.
 
-Major challenges include cybersecurity threats, implementation costs, shortage of skilled professionals, data privacy concerns, and integration with existing systems.
+It was the original Contagion Signature—the unique, systemic broadcast that had initiated the Great Collapse and erased all life in Neo-Veridia decades ago. The "Cartographer" was not a savior; it was the mechanism of the very disaster she was archiving. It hadn't come for her help; it had come to collect the last piece of forgotten data, ensuring its work was truly complete. Elara stared at the screen, the final key already uploaded.
 
-### Future Outlook
+How many other dead worlds did the Cartographer calibrate on?
 
-Technology adoption is expected to continue increasing as organizations seek scalable and intelligent digital solutions.
+# Test Case 2: Educational Report on Renewable Energy (Focus: Solar Power)
 
----
+The objective is to create a professional, structured educational report on solar energy, emphasizing factual accuracy and critical analysis using tailored prompting techniques.
 
-## 4. Decision-Making Prompt
+<img width="1037" height="585" alt="image" src="https://github.com/user-attachments/assets/599151cb-642d-4b5c-b1b6-f89f4a86ba05" />
 
-**Prompt:**
 
-> "Choose the three most important technology trends for businesses from AI, cloud computing, IoT, cybersecurity, blockchain, and automation. Select them based on business impact, adoption potential, scalability, and long-term relevance. Explain your choices."
 
-### AI Decision Output
+**1. First Draft: Simple Prompt (Establishing Baseline)**
 
-The three most important trends are:
+Technique: Basic Query
 
-1. **Artificial Intelligence** – Because it can automate tasks, analyze data, and support business decisions.
-2. **Cloud Computing** – Because it provides scalable and flexible infrastructure.
-3. **Cybersecurity** – Because protecting digital infrastructure is essential for every modern organization.
+Prompt: Write a paragraph defining solar energy and its importance.
 
----
+Goal: Establish a brief, functional definition for the report.
 
-## 5. Answer Engineering + Fact Check Prompt
+Output: First Draft (Basic definition, lacks depth and structure for a report.)
 
-**Prompt:**
+Solar energy is the radiant light and heat from the sun that is harnessed using a range of ever-evolving technologies such as solar heating, photovoltaics, solar thermal energy, and solar architecture. It is an extremely important source of renewable power because it is non-polluting and readily available. As fossil fuel reserves dwindle and climate change concerns rise, solar power provides a viable, long-term alternative for generating electricity globally.
 
-> "Rewrite the report as a professional business report with headings and concise paragraphs. Avoid unsupported statistics and exaggerated claims. Clearly distinguish general industry observations from specific factual claims. Include a fact-check section identifying information that should be verified before publication."
+**2. Refined Content: Query Decomposition & Fact Check List**
 
-### Fact Check List
+Technique: Query Decomposition
 
-| Claim/Area                    | Verification Required                  |
-| ----------------------------- | -------------------------------------- |
-| AI adoption                   | Verify using recent industry reports   |
-| Cloud computing growth        | Verify using current market research   |
-| Cybersecurity risks           | Verify using security reports          |
-| IoT adoption                  | Verify using recent industry data      |
-| Future technology predictions | Present as forecasts rather than facts |
+Prompt: Break down the topic into technical, economic, and environmental aspects.
 
----
+Goal: Ensure comprehensive coverage of core facts.
 
-## 6. Semantic Filtering Prompt
+Technique: Fact Check List
 
-**Prompt:**
+Prompt: Mandate the inclusion of specific technical and economic data points.
 
-> "Filter the report for an engineering-student audience. Use formal but simple language. Remove unnecessary marketing language, unsupported statistics, repetition, and overly technical explanations. Keep only information directly related to technology market trends."
+Goal: Ensure factual accuracy and depth for a report.
 
-### Result
+Prompt (Decomposed + Fact Check List):
 
-The content became:
+Query: "Generate a two-part section for an educational report on solar energy. Part 1 must be a Technical Overview that distinguishes between Photovoltaics (PV) and Concentrated Solar Power (CSP). Part 2 must be an Economic Summary that cites the recent global capacity growth rate (mentioning the terawatt scale) and briefly list two main market drivers. Use professional, objective language."
 
-* More concise
-* More technically relevant
-* Easier to understand
-* Less repetitive
-* More suitable for academic submission
+Output: Refined Content (More descriptive, factually grounded, and structured.)
 
----
+Technical Overview
+Solar energy primarily utilizes two technologies: Photovoltaics (PV) and Concentrated Solar Power (CSP). PV systems convert sunlight directly into electricity using semiconductor materials, making them suitable for decentralized, residential, and commercial applications.
 
-# TEST CASE 2: ARTIFICIAL INTELLIGENCE IMPACT ON HEALTHCARE
+CSP systems, conversely, use mirrors or lenses to concentrate a large area of sunlight onto a small receiver, converting the intense heat into steam to drive a traditional turbine for utility-scale power generation.
 
-## 1. Topic
+Economic Summary
+The solar market has experienced exponential growth, surpassing the one-terawatt (TW) global capacity milestone in the early 2020s. This rapid expansion is driven by two main factors: significant cost reduction in PV modules (dropping over 80% in the last decade) and robust government policies, such as tax credits and Renewable Portfolio Standards, which stabilize investment and market demand.
 
-**Impact of Artificial Intelligence on Healthcare**
+**3. Multiple Versions: Semantic Filter & Tail Generation**
 
----
+Version A: Semantic Filter (Controlling Tone)
 
-## 2. Basic Prompt
+Technique: Semantic Filter
 
-**Prompt:**
+Prompt: Apply stylistic constraints (skeptical, critically analytical tone).
 
-> "Write an article about the impact of artificial intelligence on healthcare."
+Goal: Change the narrative focus to challenges and limitations.
 
-### First Draft Output
+Prompt (Semantic Filter):
 
-Artificial intelligence is becoming increasingly important in healthcare. It can assist doctors in analyzing medical information, detecting patterns, supporting diagnosis, and managing healthcare operations.
+"Rewrite the Economic Summary section using a skeptical, critically analytical tone. Focus the discussion entirely on the major challenges and drawbacks, specifically mentioning grid integration issues and the land footprint requirements of large solar farms."
 
-AI can be used in medical imaging, patient monitoring, drug discovery, virtual assistants, and hospital management. Machine learning algorithms can analyze large amounts of data and identify patterns that may be difficult to detect manually.
+Output: Version A (Critically Analytical Tone)
 
-However, AI in healthcare also has challenges such as privacy, security, bias, reliability, and the need for human supervision.
+Challenges and Limitations
+Despite its apparent scale, solar energy faces severe limitations that undermine its reliability. Chief among these is intermittency, creating massive grid integration issues that necessitate costly and inefficient backup power or prohibitively expensive battery storage. Furthermore, the land footprint required for utility-scale solar farms is substantial, leading to ecological disruption and competition for arable land. While costs have dropped, the total system cost, including storage and transmission upgrades to manage its instability, remains a stubborn barrier to achieving true grid parity.
 
----
+Version B: Tail Generation (Adding Future Depth)
 
-## 3. Query Decomposition Prompt
+Technique: Tail Generation
 
-**Prompt:**
+Prompt: Extend the content by creating a specific future-looking analysis section.
 
-> "Create an article about the impact of AI on healthcare by completing these tasks separately:
->
-> 1. Explain AI in healthcare.
-> 2. Identify major applications.
-> 3. Explain benefits.
-> 4. Explain limitations and risks.
-> 5. Discuss the role of healthcare professionals.
-> 6. Discuss future possibilities.
-> 7. Provide a conclusion.
->    Use formal, educational language."
+Goal: Add predictive depth to the factual report.
 
-### Refined Output Structure
+Prompt (Tail Generation):
 
-**Introduction**
+"Using the latest section on Challenges, logically extend the report by writing a concluding section called 'The Future: Solutions and Innovation.' This section must specifically discuss the emerging role of perovskite solar cells and advanced computational weather modeling to address the prior challenges."
 
-Artificial intelligence refers to computational techniques that can perform tasks such as pattern recognition, prediction, classification, and decision support. Healthcare is one area where these capabilities can assist professionals and organizations.
+Output: Version B (Extended Future Outlook)
 
-**Major Applications**
+The Future: Solutions and Innovation
+The trajectory of solar growth depends heavily on overcoming existing technical hurdles. Promising innovations include the rapid development of perovskite solar cells, which offer higher efficiencies and lower manufacturing costs than traditional silicon, potentially reducing land footprint needs.
 
-* Medical image analysis
-* Clinical decision support
-* Patient monitoring
-* Drug discovery
-* Administrative automation
-* Personalized healthcare
-* Healthcare chatbots and virtual assistants
+Simultaneously, computational improvements, specifically advanced weather modeling paired with AI, are being deployed to predict power output fluctuations hours or days in advance. This predictive capability is crucial for utilities to manage intermittency, enabling smoother grid integration without massive reliance on fossil fuel backups.
 
-**Benefits**
 
-AI can help process large datasets, automate repetitive activities, support clinical workflows, and potentially improve efficiency.
+<img width="978" height="787" alt="Screenshot 2026-11-25 183609" src="https://github.com/user-attachments/assets/9f32b3d8-4500-4985-8796-2f551872decb" />
 
-**Challenges**
 
-Important challenges include data privacy, algorithmic bias, model reliability, cybersecurity, explainability, and regulatory requirements.
+## Educational Report: Solar Energy
 
-**Role of Healthcare Professionals**
+**1. Executive Summary**
 
-AI should support rather than automatically replace qualified healthcare professionals. Human expertise remains important for interpreting results, considering patient context, communicating with patients, and making clinical decisions.
+Solar energy, derived from the sun's radiant power, has become a pivotal source in the global energy transition, recently surpassing one terawatt (TW) of installed capacity. Driven by significant cost reductions and favorable government policies, this renewable resource offers a clean alternative to fossil fuels. However, its widespread adoption faces critical barriers, primarily related to power intermittency, grid integration complexities, and the substantial land requirements of large-scale arrays. Future innovation in advanced materials, like perovskite cells, and computational predictive modeling are essential to achieving its full potential and ensuring grid stability.
 
-**Future Possibilities**
+**2. Technical and Economic Analysis**
 
-Future healthcare systems may increasingly combine AI with medical devices, electronic health records, robotics, and remote monitoring systems.
+Solar energy systems primarily operate through Photovoltaics (PV), which convert light directly into electricity via semiconductors for both distributed and utility use, and Concentrated Solar Power (CSP), which uses mirrors to generate heat for steam-driven turbines, generally used for large-scale power generation. Economically, the industry has matured, marked by the achievement of the TW capacity milestone. This growth is directly attributable to the drastic reduction in PV module costs (over 80% since 2010) and supportive regulatory frameworks, making solar deployment increasingly competitive against traditional sources.
 
-**Conclusion**
 
-AI has significant potential to support healthcare, but responsible implementation requires appropriate validation, privacy protection, human oversight, and continuous evaluation.
+## Conclusion:
 
----
-
-# 4. Menu Actions Prompt
-
-**Prompt:**
-
-> "You are preparing an educational article on AI in healthcare. Choose the most appropriate approach from the following:
-> A. Focus only on advantages.
-> B. Focus only on technical implementation.
-> C. Provide a balanced discussion of applications, benefits, limitations, ethics, and future possibilities.
-> D. Write the article as a fictional story.
-> Select the best option and explain why."
-
-### Decision
-
-**Selected Option: C**
-
-A balanced discussion is most suitable because healthcare is a high-impact field where both the potential benefits and risks of AI need to be considered.
-
----
-
-# 5. Tail Generation Prompt
-
-**Prompt:**
-
-> "Continue the article by expanding the section on challenges and ethical considerations. Maintain the same formal tone and connect the new content naturally with the previous section."
-
-### Generated Extension
-
-Another important consideration is the responsible use of patient data. Healthcare AI systems may require access to large datasets, making data protection and secure handling essential. Poor-quality or unrepresentative data can also affect model performance and may contribute to biased outcomes.
-
-Transparency is another challenge. Some AI systems can produce complex predictions that are difficult for users to interpret. Therefore, healthcare organizations need appropriate validation and monitoring processes before relying on AI-assisted outputs.
-
-Human oversight remains essential. AI-generated recommendations should be reviewed within the appropriate professional and clinical context rather than being treated as automatically correct.
-
----
-
-# 6. Fact Check List
-
-Before publishing the article, the following points should be verified:
-
-| Area                    | Verification                                                |
-| ----------------------- | ----------------------------------------------------------- |
-| Medical claims          | Verify using reliable medical sources                       |
-| AI capabilities         | Confirm that the stated capability is technically supported |
-| Diagnostic applications | Verify evidence and intended use                            |
-| Patient privacy         | Check applicable healthcare data regulations                |
-| AI limitations          | Compare with current research                               |
-| Future predictions      | Clearly label them as possibilities or forecasts            |
-
----
-
-# 7. Semantic Filtering
-
-**Prompt:**
-
-> "Apply a semantic filter to the article. Keep the content educational, neutral, evidence-oriented, and suitable for engineering students. Remove exaggerated claims, fear-based language, unnecessary jargon, unsupported medical advice, and promotional statements."
-
-### Filtered Result
-
-The final article:
-
-* Uses an academic tone.
-* Avoids exaggerated claims.
-* Does not present AI as a replacement for doctors.
-* Separates current applications from future possibilities.
-* Highlights both benefits and risks.
-* Uses language suitable for engineering students.
-
----
-
-# COMPARISON OF PROMPT VERSIONS
-
-| Prompt Version      | Characteristics                          | Output Quality          |
-| ------------------- | ---------------------------------------- | ----------------------- |
-| Basic Prompt        | Simple instruction                       | Basic                   |
-| Query Decomposition | Breaks task into sub-tasks               | Better structure        |
-| Decision Making     | Selects the most appropriate direction   | More focused            |
-| Answer Engineering  | Specifies format and audience            | More organized          |
-| Fact Check List     | Identifies claims requiring verification | More reliable           |
-| Tail Generation     | Expands existing content                 | Greater depth           |
-| Menu Actions        | Provides multiple choices                | Better decision control |
-| Semantic Filter     | Controls relevance, tone, and style      | More polished           |
-| Combined Prompt     | Uses multiple techniques                 | Highest quality         |
-
----
-
-# FINAL VERSION – BUSINESS REPORT
-
-## Emerging Technology Market Trends
-
-### Introduction
-
-The technology industry is undergoing continuous transformation due to advances in artificial intelligence, cloud computing, cybersecurity, automation, and connected devices. These technologies are changing how organizations develop products, manage operations, analyze information, and interact with customers.
-
-### Major Market Trends
-
-**Artificial Intelligence:**
-AI is increasingly used for automation, data analysis, prediction, recommendation systems, and decision support. Generative AI has also expanded the range of tasks that can be assisted by AI systems.
-
-**Cloud Computing:**
-Cloud computing allows organizations to obtain computing resources and software services through scalable infrastructure. It can reduce the need for organizations to maintain all computing infrastructure themselves.
-
-**Cybersecurity:**
-The growth of digital services has increased the importance of protecting systems, applications, networks, and information from unauthorized access and other cyber threats.
-
-**Automation:**
-Businesses are adopting automation to handle repetitive processes and improve operational efficiency. Automation is increasingly combined with AI to perform more complex tasks.
-
-**Internet of Things:**
-IoT enables physical devices and sensors to collect and exchange information. Applications include industrial monitoring, smart buildings, logistics, and connected consumer devices.
-
-### Business Opportunities
-
-Emerging technologies provide opportunities for organizations to create new products and services, improve productivity, reduce repetitive work, and develop data-driven business models.
-
-### Challenges
-
-Organizations may face challenges involving implementation costs, cybersecurity, data privacy, integration with existing systems, employee training, and availability of skilled professionals.
-
-### Future Outlook
-
-Technology adoption is expected to remain an important part of business strategy. Organizations that evaluate emerging technologies carefully and implement them according to their actual requirements can potentially improve efficiency and competitiveness.
-
-### Conclusion
-
-Artificial intelligence, cloud computing, cybersecurity, automation, and IoT are important technology trends influencing modern businesses. Structured analysis and responsible adoption are necessary to obtain their benefits while managing associated risks.
-
----
-
-# FINAL VERSION – ARTICLE
-
-## Artificial Intelligence and Its Impact on Healthcare
-
-### Introduction
-
-Artificial Intelligence (AI) is becoming an important technology in healthcare. AI systems can process large amounts of information, recognize patterns, automate selected tasks, and provide decision-support capabilities. These applications have the potential to improve healthcare processes when implemented appropriately.
-
-### Applications of AI in Healthcare
-
-AI can be applied in several areas of healthcare. Medical imaging systems can assist professionals in analyzing images and identifying patterns. Machine learning can also be used in research and prediction tasks.
-
-Other applications include patient monitoring, administrative automation, drug discovery, virtual assistants, and personalized healthcare systems.
-
-### Benefits
-
-AI can help healthcare organizations process information efficiently and automate repetitive activities. It may also assist professionals by providing additional information for consideration during appropriate workflows.
-
-### Challenges
-
-The use of AI in healthcare introduces several challenges. Patient information must be handled securely, and systems should be evaluated for reliability and potential bias. The quality and representativeness of training data can influence system performance.
-
-Another challenge is explainability. Users may need to understand how an AI system arrived at a particular output, especially when the output influences important decisions.
-
-### Role of Healthcare Professionals
-
-AI should generally be viewed as a tool that supports qualified healthcare professionals rather than as an automatic replacement for professional judgment. Human oversight is important for interpreting AI outputs and considering patient-specific circumstances.
-
-### Future Scope
-
-AI may become increasingly integrated with electronic health records, medical devices, remote monitoring systems, robotics, and other digital healthcare technologies. Future developments will require careful testing, responsible data management, appropriate regulation, and continuous monitoring.
-
-### Conclusion
-
-Artificial Intelligence has significant potential to support healthcare through medical analysis, automation, monitoring, research, and decision support. However, successful adoption requires attention to privacy, security, bias, reliability, explainability, and human oversight. Therefore, AI should be implemented as a responsible support technology alongside qualified healthcare professionals.
-
----
-
-# OBSERVATION
-
-The experiment demonstrated that the quality of AI-generated content depends significantly on the structure of the prompt. A basic prompt produced a general response, whereas structured prompts generated more organized, focused, and detailed content.
-
-The use of query decomposition improved the logical structure. Decision-making prompts helped select an appropriate direction. Answer engineering improved formatting and audience suitability. Fact-check prompts increased attention to accuracy, while semantic filtering removed irrelevant and exaggerated content. Tail generation helped expand existing content without losing continuity.
-
----
-
-# RESULT
-
-The experiment was successfully completed by applying different prompt patterns to two content-generation scenarios. Multiple versions of reports and articles were generated and refined using structured prompting techniques.
-
-The final outputs were more coherent, relevant, organized, and suitable for academic use than the initial outputs.
-
----
-
-# CONCLUSION
-
-This experiment demonstrated that prompt engineering can significantly influence the quality of AI-generated content. Simple prompts can generate basic information, while advanced techniques such as **query decomposition, decision making, answer engineering, fact checking, tail generation, menu actions, and semantic filtering** provide greater control over the generated output.
-
-The experiment also showed that iterative prompting can improve the **structure, accuracy, relevance, creativity, tone, and completeness** of generated content. Therefore, effective prompt design is an important skill for using AI models such as ChatGPT for reports, articles, case studies, and other forms of content creation.
-
-## LEARNING OUTCOME
-
-After completing this experiment, the following skills were gained:
-
-1. Understanding different prompt patterns.
-2. Designing structured prompts for content generation.
-3. Refining AI-generated content iteratively.
-4. Comparing basic and advanced prompting approaches.
-5. Applying fact-checking and semantic filtering.
-6. Evaluating AI-generated content for quality and accuracy.
-7. Producing polished academic content using AI assistance.
+By applying various prompting techniques, you can generate high-quality content for a wide range of use cases, from business reports and case studies to creative works like short stories and articles. This experiment demonstrates how structured prompting can guide AI models like ChatGPT to create coherent, accurate, and engaging outputs tailored to specific needs.
